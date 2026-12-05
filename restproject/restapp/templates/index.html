@@ -1,0 +1,23 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Home</title><link rel="stylesheet" href="{%static 'style.css'%}"></head>
+<body>
+<header class="site-header"><a class="brand" href="{% url 'index' %}"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
+<nav class="navbar">
+<a href="{% url 'index' %}">Home</a>
+<a href="{% url 'menu' %}">Menu</a>
+<a href="{% url 'administration' %}">Administration</a>
+<a href="{% url 'contact' %}">Contact Us</a>
+</nav>
+<main class="container">
+<section class="hero"><div class="hero-content"><p class="eyebrow">A TASTE OF TRADITION</p><h1>Celebrate Flavours.<br>Share Happiness.</h1><p>Discover authentic Indian recipes, freshly prepared with aromatic spices and the finest ingredients. Make every meal a royal experience.</p><a class="button" href="menu.html">EXPLORE OUR MENU</a></div></section>
+<section class="home-cards">
+<article class="feature-card"><h2>Our Special Menu</h2><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=85" alt="Indian curry"><p>Traditional favourites and chef's specials, prepared fresh every day.</p><a href="menu.html" class="text-link">View all dishes →</a></article>
+<article class="feature-card"><h2>Gather Around</h2><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Restaurant dining area"><p>A warm, welcoming place for family dinners, celebrations and friends.</p><a href="contact.html" class="text-link">Plan your visit →</a></article>
+<article class="feature-card"><h2>Meet Our Team</h2><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=85" alt="Chef preparing food"><p>Our passionate team brings care, creativity and hospitality to your table.</p><a href="administration.html" class="text-link">Meet the team →</a></article>
+</section>
+<section class="welcome"><h2>Welcome to Royal Spice</h2><p>From comforting classics to celebratory feasts, every plate is made to bring people together. We believe great food begins with quality ingredients, careful preparation and a generous serving of hospitality.</p></section>
+</main>
+<footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>pugazh R</strong></p></footer>
+</body></html>
