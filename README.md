@@ -576,7 +576,8 @@ body {
 
 ![alt text](<Screenshot 2026-12-05 232455.png>)
 ![alt text](web5...png)
-<img width="1920" height="1080" alt="Screenshot 2026-12-05 232455" src="https://github.com/user-attachments/assets/dd67faa7-7b9d-4ac6-8b7c-59af2faab96f" />
+<img width="1080" height="488" alt="WhatsApp Image 2026-12-05 at 11 40 59 PM" src="https://github.com/user-attachments/assets/2d1baab8-38bc-453a-8215-c05a2d0065bf" />
+
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
